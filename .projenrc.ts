@@ -25,7 +25,7 @@ const project = new Project({
     deps: [
       '@eslint/compat@2.1.1',
       '@eslint/js@10.0.1',
-      'eslint-config-prettier@10.1.8',
+      'eslint-config-prettier@10.1.9',
       'eslint-plugin-import-x@4.18.1',
       'eslint-plugin-jsdoc@65.5.6',
       'eslint-plugin-prettier@5.5.7',
