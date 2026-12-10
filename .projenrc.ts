@@ -33,7 +33,7 @@ const project = new Project({
       'eslint-plugin-react-hooks@7.1.1',
       'eslint-plugin-unicorn@80.0.0',
       'globals@17.15.0',
-      'typescript-eslint@8.74.0',
+      'typescript-eslint@8.75.0',
     ],
     devDeps: [
       '@langri-sha/projen-project@*',
