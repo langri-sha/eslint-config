@@ -15,7 +15,7 @@ const project = new Project({
     keywords: ['eslint', 'eslint-config', 'flat-config', 'typescript'],
     license: 'MIT',
     licensed: true,
-    minNodeVersion: '24.22.1',
+    minNodeVersion: '26.15.0',
     peerDependencyOptions: {
       pinnedDevDependency: false,
     },
