@@ -198,8 +198,8 @@ importers:
         specifier: 4.20.4
         version: 4.20.4(@typescript-eslint/parser@8.77.0(eslint@10.16.0)(typescript@6.0.3))(@typescript-eslint/utils@8.77.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)
       eslint-plugin-jsdoc:
-        specifier: 65.9.2
-        version: 65.9.2(eslint@10.16.0)(typescript@6.0.3)
+        specifier: 65.9.3
+        version: 65.9.3(eslint@10.16.0)(typescript@6.0.3)
       eslint-plugin-prettier:
         specifier: 5.5.7
         version: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.16.0))(eslint@10.16.0)(prettier@3.9.9)
@@ -1235,8 +1235,8 @@ packages:
       eslint-import-resolver-node:
         optional: true
 
-  eslint-plugin-jsdoc@65.9.2:
-    resolution: {integrity: sha512-XxpVsOjVZotJg31XS1ro6PW5shprmpTucZxlVicMVh7B9JnLk01XRsfYfYZ92Z0SXavAdle3kQWCmCK0g1i22A==}
+  eslint-plugin-jsdoc@65.9.3:
+    resolution: {integrity: sha512-br1XG/bkFVwsuSr7IrF60aB/srSp4pMZ0tAQbGXTrp2CjxYlZLCxjR9XkRIYX/eJl37Cxy9aVmsZU7Mp/MGjPA==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -3673,7 +3673,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-jsdoc@65.9.2(eslint@10.16.0)(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.9.3(eslint@10.16.0)(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
       '@es-joy/jsdoccomment': 1.2.14
