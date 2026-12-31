@@ -92,7 +92,7 @@
     },
     {
       "name": "eslint-plugin-import-x",
-      "version": "4.20.4",
+      "version": "4.20.5",
       "type": "runtime"
     },
     {
